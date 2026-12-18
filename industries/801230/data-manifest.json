@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-18",
     "industry": "综合",
     "indexCode": "801230.SI",
     "classification": "申万2021版一级",
     "universeType": "行情为申万指数历史；财务为最新在市SW2021成分固定回溯，上市后纳入",
     "universeCount": 20,
-    "rawMembershipCount": 40,
+    "rawMembershipCount": 39,
     "excludedInactive": [
       {
         "code": "000556.SZ",
@@ -81,10 +81,6 @@
         "name": "*ST富润(退市)"
       },
       {
-        "code": "000003.SZ",
-        "name": "PT金田A(退市)"
-      },
-      {
         "code": "600747.SH",
         "name": "退市大控(退市)"
       }
@@ -127,10 +123,10 @@
     "companyMarketCapMethod": "daily_basic.total_mv÷10000，全部普通股按A股价格估值，与项目2公司明细同字段；不等于申万行业市值分拆",
     "financialVersusValuation": "财务柱汇总全公司合并报表及标注估算，含亏损、不按自由流通比例缩放；申万PE采用独立指数口径，方法核对见PE_METHOD_REVIEW.md，不以公布市值÷PE反推实际利润",
     "project2URL": "https://leejiazhi88-gif.github.io/2-BigAtotal2/",
-    "financialAsOf": "20261211",
-    "universeAsOf": "20261211",
-    "companyQuoteAsOf": "20261211",
-    "latestQuoteDate": "20261211",
+    "financialAsOf": "20261218",
+    "universeAsOf": "20261218",
+    "companyQuoteAsOf": "20261218",
+    "latestQuoteDate": "20261218",
     "latestQuoteMethod": "最右侧最新交易日观察点；市值/PE使用同日申万值，财务沿用最近财报季度；最近4季不重复计入该观察点"
   },
   "rawIncomeRows": 3629,
@@ -180,7 +176,7 @@
     "code": "801230.SI",
     "scope": "SW公布市值/PE与财报汇总分离",
     "project2AsOf": "20261110",
-    "financialAsOf": "20261211",
+    "financialAsOf": "20261218",
     "financialHash": "485dfc4f49d96c28fd8f10149ed7a7537c7e8ad9f3005d3ebe8cd0e95ce18366",
     "sectorFinancialHashes": {
       "801231.SI": "485dfc4f49d96c28fd8f10149ed7a7537c7e8ad9f3005d3ebe8cd0e95ce18366"
@@ -312,32 +308,32 @@
   "validationScopeNote": "既有validation中的market字段仅核验公司报价；申万行情覆盖见valuationAlignment。",
   "latestQuote": {
     "sourceFile": "latest-quotes-source.json",
-    "date": "20261211",
-    "financialSnapshot": "2026-12-11",
+    "date": "20261218",
+    "financialSnapshot": "2026-12-18",
     "quarterlySeriesUnchanged": true,
     "indices": [
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801230.SI",
-        "marketCap": 1444.4924,
-        "marketCapObserved": 1444.4924,
-        "pe": 61.53,
-        "peRaw": 61.53,
+        "marketCap": 1445.2481,
+        "marketCapObserved": 1445.2481,
+        "pe": 61.37,
+        "peRaw": 61.37,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
       },
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801231.SI",
-        "marketCap": 1444.4924,
-        "marketCapObserved": 1444.4924,
-        "pe": 61.53,
-        "peRaw": 61.53,
+        "marketCap": 1445.2481,
+        "marketCapObserved": 1445.2481,
+        "pe": 61.37,
+        "peRaw": 61.37,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
@@ -346,9 +342,9 @@
   },
   "currentRefresh": {
     "sourceFile": "../../refresh-source.json.gz",
-    "financialAsOf": "20261211",
-    "universeAsOf": "20261211",
-    "companyQuoteAsOf": "20261211",
+    "financialAsOf": "20261218",
+    "universeAsOf": "20261218",
+    "companyQuoteAsOf": "20261218",
     "estimatedCount": 0,
     "missingCount": 0,
     "auditFile": "freshness-audit.json (project root)",

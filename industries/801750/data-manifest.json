@@ -1,12 +1,12 @@
 {
   "meta": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-18",
     "industry": "计算机",
     "indexCode": "801750.SI",
     "classification": "申万2021版一级",
     "universeType": "行情为申万指数历史；财务为最新在市SW2021成分固定回溯，上市后纳入",
     "universeCount": 358,
-    "rawMembershipCount": 382,
+    "rawMembershipCount": 381,
     "excludedInactive": [
       {
         "code": "002308.SZ",
@@ -97,10 +97,6 @@
         "name": "国华退(退市)"
       },
       {
-        "code": "002898.SZ",
-        "name": "赛隆退(退市)"
-      },
-      {
         "code": "300330.SZ",
         "name": "计通退(退市)"
       }
@@ -143,10 +139,10 @@
     "companyMarketCapMethod": "daily_basic.total_mv÷10000，全部普通股按A股价格估值，与项目2公司明细同字段；不等于申万行业市值分拆",
     "financialVersusValuation": "财务柱汇总全公司合并报表及标注估算，含亏损、不按自由流通比例缩放；申万PE采用独立指数口径，方法核对见PE_METHOD_REVIEW.md，不以公布市值÷PE反推实际利润",
     "project2URL": "https://leejiazhi88-gif.github.io/2-BigAtotal2/",
-    "financialAsOf": "20261211",
-    "universeAsOf": "20261211",
-    "companyQuoteAsOf": "20261211",
-    "latestQuoteDate": "20261211",
+    "financialAsOf": "20261218",
+    "universeAsOf": "20261218",
+    "companyQuoteAsOf": "20261218",
+    "latestQuoteDate": "20261218",
     "latestQuoteMethod": "最右侧最新交易日观察点；市值/PE使用同日申万值，财务沿用最近财报季度；最近4季不重复计入该观察点"
   },
   "rawIncomeRows": 36857,
@@ -196,7 +192,7 @@
     "code": "801750.SI",
     "scope": "SW公布市值/PE与财报汇总分离",
     "project2AsOf": "20261110",
-    "financialAsOf": "20261211",
+    "financialAsOf": "20261218",
     "financialHash": "00f0ef070c48b8746e10a43efa2182ca2421411e9cb42a324ed2c0faa21fbade",
     "sectorFinancialHashes": {
       "801104.SI": "8b68ef4d305f2f04d955c912348fdd75f4fbf401111ca7b2758f5359a2149d7b",
@@ -362,58 +358,58 @@
   "validationScopeNote": "既有validation中的market字段仅核验公司报价；申万行情覆盖见valuationAlignment。",
   "latestQuote": {
     "sourceFile": "latest-quotes-source.json",
-    "date": "20261211",
-    "financialSnapshot": "2026-12-11",
+    "date": "20261218",
+    "financialSnapshot": "2026-12-18",
     "quarterlySeriesUnchanged": true,
     "indices": [
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801750.SI",
-        "marketCap": 37474.5913,
-        "marketCapObserved": 37474.5913,
-        "pe": 56.56,
-        "peRaw": 56.56,
+        "marketCap": 36782.5448,
+        "marketCapObserved": 36782.5448,
+        "pe": 55.3,
+        "peRaw": 55.3,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
       },
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801104.SI",
-        "marketCap": 14537.6661,
-        "marketCapObserved": 14537.6661,
-        "pe": 74.6,
-        "peRaw": 74.6,
+        "marketCap": 14254.4161,
+        "marketCapObserved": 14254.4161,
+        "pe": 73.0,
+        "peRaw": 73.0,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
       },
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801103.SI",
-        "marketCap": 11780.0412,
-        "marketCapObserved": 11780.0412,
-        "pe": 103.78,
-        "peRaw": 103.78,
+        "marketCap": 11345.5931,
+        "marketCapObserved": 11345.5931,
+        "pe": 99.84,
+        "peRaw": 99.84,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
       },
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801101.SI",
-        "marketCap": 11156.884,
-        "marketCapObserved": 11156.884,
-        "pe": 29.56,
-        "peRaw": 29.56,
+        "marketCap": 11182.5356,
+        "marketCapObserved": 11182.5356,
+        "pe": 29.46,
+        "peRaw": 29.46,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
@@ -422,9 +418,9 @@
   },
   "currentRefresh": {
     "sourceFile": "../../refresh-source.json.gz",
-    "financialAsOf": "20261211",
-    "universeAsOf": "20261211",
-    "companyQuoteAsOf": "20261211",
+    "financialAsOf": "20261218",
+    "universeAsOf": "20261218",
+    "companyQuoteAsOf": "20261218",
     "estimatedCount": 0,
     "missingCount": 0,
     "auditFile": "freshness-audit.json (project root)",

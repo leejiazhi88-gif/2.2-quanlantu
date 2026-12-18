@@ -1,20 +1,16 @@
 {
   "meta": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-18",
     "industry": "房地产",
     "indexCode": "801180.SI",
     "classification": "申万2021版一级",
     "universeType": "行情为申万指数历史；财务为最新在市SW2021成分固定回溯，上市后纳入",
     "universeCount": 95,
-    "rawMembershipCount": 114,
+    "rawMembershipCount": 112,
     "excludedInactive": [
       {
         "code": "000047.SZ",
         "name": "ST中侨(退市)"
-      },
-      {
-        "code": "000667.SZ",
-        "name": "ST美置(退市)"
       },
       {
         "code": "000540.SZ",
@@ -73,10 +69,6 @@
         "name": "退市中房(退市)"
       },
       {
-        "code": "600647.SH",
-        "name": "退市同达(退市)"
-      },
-      {
         "code": "000502.SZ",
         "name": "绿景退(退市)"
       },
@@ -123,10 +115,10 @@
     "companyMarketCapMethod": "daily_basic.total_mv÷10000，全部普通股按A股价格估值，与项目2公司明细同字段；不等于申万行业市值分拆",
     "financialVersusValuation": "财务柱汇总全公司合并报表及标注估算，含亏损、不按自由流通比例缩放；申万PE采用独立指数口径，方法核对见PE_METHOD_REVIEW.md，不以公布市值÷PE反推实际利润",
     "project2URL": "https://leejiazhi88-gif.github.io/2-BigAtotal2/",
-    "financialAsOf": "20261211",
-    "universeAsOf": "20261211",
-    "companyQuoteAsOf": "20261211",
-    "latestQuoteDate": "20261211",
+    "financialAsOf": "20261218",
+    "universeAsOf": "20261218",
+    "companyQuoteAsOf": "20261218",
+    "latestQuoteDate": "20261218",
     "latestQuoteMethod": "最右侧最新交易日观察点；市值/PE使用同日申万值，财务沿用最近财报季度；最近4季不重复计入该观察点"
   },
   "rawIncomeRows": 16894,
@@ -176,7 +168,7 @@
     "code": "801180.SI",
     "scope": "SW公布市值/PE与财报汇总分离",
     "project2AsOf": "20261110",
-    "financialAsOf": "20261211",
+    "financialAsOf": "20261218",
     "financialHash": "04b21115b9025f6cf8311e7626bda7043169b24a84465cbc2c944ab97a65c6ba",
     "sectorFinancialHashes": {
       "801181.SI": "75230c6085178b40bf4f7640bfd29d3e4379d889b76929e688d9beea21937e8e",
@@ -322,45 +314,45 @@
   "validationScopeNote": "既有validation中的market字段仅核验公司报价；申万行情覆盖见valuationAlignment。",
   "latestQuote": {
     "sourceFile": "latest-quotes-source.json",
-    "date": "20261211",
-    "financialSnapshot": "2026-12-11",
+    "date": "20261218",
+    "financialSnapshot": "2026-12-18",
     "quarterlySeriesUnchanged": true,
     "indices": [
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801180.SI",
-        "marketCap": 8288.5098,
-        "marketCapObserved": 8288.5098,
-        "pe": 10.96,
-        "peRaw": 10.96,
+        "marketCap": 8035.7672,
+        "marketCapObserved": 8035.7672,
+        "pe": 10.58,
+        "peRaw": 10.58,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
       },
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801181.SI",
-        "marketCap": 7799.1775,
-        "marketCapObserved": 7799.1775,
-        "pe": 10.41,
-        "peRaw": 10.41,
+        "marketCap": 7555.0447,
+        "marketCapObserved": 7555.0447,
+        "pe": 10.03,
+        "peRaw": 10.03,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
       },
       {
-        "date": "20261211",
-        "valuationDate": "20261211",
+        "date": "20261218",
+        "valuationDate": "20261218",
         "valuationSource": "sw_daily",
         "valuationCode": "801183.SI",
-        "marketCap": 489.3323,
-        "marketCapObserved": 489.3323,
-        "pe": 47.03,
-        "peRaw": 47.03,
+        "marketCap": 480.7225,
+        "marketCapObserved": 480.7225,
+        "pe": 46.11,
+        "peRaw": 46.11,
         "peStatus": "valid",
         "peNote": "",
         "financialQuarter": "2026Q3"
@@ -369,9 +361,9 @@
   },
   "currentRefresh": {
     "sourceFile": "../../refresh-source.json.gz",
-    "financialAsOf": "20261211",
-    "universeAsOf": "20261211",
-    "companyQuoteAsOf": "20261211",
+    "financialAsOf": "20261218",
+    "universeAsOf": "20261218",
+    "companyQuoteAsOf": "20261218",
     "estimatedCount": 0,
     "missingCount": 0,
     "auditFile": "freshness-audit.json (project root)",
