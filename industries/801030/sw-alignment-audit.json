@@ -3,8 +3,8 @@
   "code": "801030.SI",
   "scope": "SW公布市值/PE与财报汇总分离",
   "project2AsOf": "20261110",
-  "financialAsOf": "20261218",
-  "financialHash": "6c81ee7b3e7d0efe8a997c1904fef2ddfb9dd2cddb4738e82b7830b7cdbe629d",
+  "financialAsOf": "20261231",
+  "financialHash": "a25f7e1f61068746c93c2491411699f0fcbea74a8dd7090fa6d04b6273da74ea",
   "sectorFinancialHashes": {
     "801034.SI": "7d70416662eaa4cb69ff65964e102c7962b0c0846e650cdc74b40d407fded97f",
     "801038.SI": "183c19dde7a2f15f6c8a3ed1b993d336fb71d717f51482799137eb84fae37b05",
@@ -12,7 +12,7 @@
     "801036.SI": "482da75f65ee920815dad4c1cf197cff816ac6fdf716a925ab9317c813481d29",
     "801032.SI": "6fb5d5371d652b1702f404af02ee26200ab769aa6c10068230316d3f24c2cfa4",
     "801037.SI": "a7cccd0aecb35aa3661aa53bebd0d6162d015d79eca6573b557c5a3e97a595ff",
-    "801039.SI": "b2145ddd5e00dfc9d461103f08f09f2b9a6e68cacc82fc13b84383c62455fb7f"
+    "801039.SI": "95be1461cac20208dcf511bf97b7b1651d06d65b359b2feb4c83a161d0d8f119"
   },
   "latest": {
     "quarter": "2026Q3",
@@ -23,7 +23,7 @@
     "marketCapObserved": 43293.9299,
     "pe": 25.19,
     "revenue": 6659.4839720342,
-    "profit": 376.5110105581,
+    "profit": 376.5044448653,
     "reportedCount": 451,
     "estimatedCount": 0,
     "missingCount": 0,
